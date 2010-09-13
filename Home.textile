@@ -1,5 +1,5 @@
 Welcome to the DDS-Utils wiki!
 
-I developed the DDS-Utils as some basic means for loading and saving DirectDrawSurfaces textures.
-I often work with the DDS-format, however there are barely any tools for Mac OS X, so I started making my own.
-These tools use different libraries and combine their functionality to load and save DXt compressed textures.
+The DDS-Utils were developed as some basic means for reading and writing the [[DDS Texture Format]].
+As the DDS-format was developed as a part of DirectX, there are very few tools for Mac OS X and Linux, so I started making my own.
+These tools use different libraries and combine their functionality to load and save DXT compressed textures.
