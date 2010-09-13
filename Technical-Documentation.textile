@@ -1,4 +1,4 @@
-Third party stuff
+**Third party stuff**
 
 DDSUtil utilizes these main functions
 
@@ -11,7 +11,7 @@ This is very low-level, pushing bytes and buffers.
 
 To use the read data in Java, I added ways, to get some higher level objects, mostly BufferedImages, which then can be easily handled by any Java-Application.
 
-Scenarios
+**Scenarios**
 
 So you can break down for basic scenarios.
 
@@ -33,7 +33,7 @@ For example the pixelformat. BufferedImage has an int symbolising the order of c
 All in all, I tried to use the DDSImage pixelformat constants because they are the most accurate and unique identifiers. The closer you get to the DXTCompressors, you get the choice to input data as pixelformat or as CompressionType.
 
 
-Basic class descriptions
+**Basic class descriptions**
 
 DDSUtil
 
@@ -92,7 +92,7 @@ This one is quite simple. Thanks to the folks at JavaGaming.
 It's a static library. Squish.compress(data) receives the uncompressed databuffer and you get the compressed. Same way around for decompression.
 JSquish only works with byte-arrays, so I did some capsulation to also utilize ByteBuffers.
 
-Unsupported features
+**Unsupported features**
 
 I guess there is a lot to do with handling more kinds of BufferedImages, just on a sidenote.
 
@@ -102,7 +102,7 @@ Only 2D-Textures(one surface with MipMaps) and DXTn-compressed work properly.
 Not supported are Cubemaps (6 surfaces with MipMaps) and Volumemap (n surfaces with MipMaps).
 Also other CompressionTypes are not supported. Uncompressed is no problem, but Ati-compression for example can not be read.
 
-Planned features
+**Planned features**
 
 Some things I planed for later versions are of course support for Cube- and Volumemaps.
 
