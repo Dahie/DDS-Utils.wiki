@@ -15,17 +15,17 @@ To use the read data in Java, I added ways, to get some higher level objects, mo
 
 So you can break down for basic scenarios.
 
-   1. You have an BufferedImage and want to save to DDS
-   2. You have a Pixelstream and want to save to DDS
-   3. You have a DDS and want to display it as BufferedImage
-   4. you have a pixelstream and want to display as BufferedImage
+# You have an BufferedImage and want to save to DDS
+# You have a Pixelstream and want to save to DDS
+# You have a DDS and want to display it as BufferedImage
+# you have a pixelstream and want to display as BufferedImage
 
 
-The last one is basically a by-product. Actually a necessity for the rest, but still one of the harder parts actually, because BufferedImages can come in all kinds of flavours and to either reduce them to one flavour (for example RGBA) or to support all of them is not an easy thing.
+The last one is basically a by-product. Actually a necessity for the rest, but still one of the harder parts actually, because BufferedImages can come in all kinds of flavors and to either reduce them to one flavor (for example RGBA) or to support all of them is not an easy thing.
 
-Apart from the simple reading and writing scenarios. There is another one, which I required specifically for my programms. This is one of the bits I refactored about 3-4 times and I am still not 100% satisfied. DDSFile and DDSImageFile (and other derivates of this classes) are objects to store all important information about the DDS-file in a reduced, yet high-level fashion. You have access to pixelformat, meta-data, Image-data and you don't have to think about compression or anything. I use this classes in my filelists.
+Apart from the simple reading and writing scenarios. There is one more thing, which I required specifically for my programs. This is one of the bits I refactored about 3-4 times and I am still not 100% satisfied. DDSFile and DDSImageFile (and other derivates of this classes) are objects to store all important information about the DDS-file in a reduced, yet high-level fashion. You have access to pixelformat, meta-data, Image-data and you don't have to think about compression or anything. I use this classes in my filelists.
 
-Flavours, conversion, redundancies
+# Flavors, conversion, redundancies
 
 One of the tricky parts is to find common ways to convert data.
 For example the pixelformat. BufferedImage has an int symbolising the order of colors in the Raster. JSquish has an Enum-class for the CompressionTypes, DDSImage, has int constants defining the pixelformat of the DDS-file. This can be a lot of conversion back and forth to ensure compatibility.
